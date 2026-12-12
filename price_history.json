@@ -331,7 +331,7 @@
   "https://suumo.jp/chukoikkodate/chiba/sc_sammu/nc_21686873/": 1900000,
   "https://suumo.jp/chukoikkodate/ibaraki/sc_hokota/nc_21622769/": 990000,
   "https://suumo.jp/chukoikkodate/chiba/sc_oamishirasato/nc_21697939/": 900000,
-  "https://suumo.jp/chukoikkodate/ibaraki/sc_toride/nc_79139621/": 2500000,
+  "https://suumo.jp/chukoikkodate/ibaraki/sc_toride/nc_79139621/": 2000000,
   "https://suumo.jp/chukoikkodate/chiba/sc_oamishirasato/nc_21714234/": 2980000,
   "https://suumo.jp/chukoikkodate/chiba/sc_sosa/nc_21667021/": 1780000,
   "https://suumo.jp/chukoikkodate/chiba/sc_mobara/nc_21740941/": 1900000,
@@ -426,5 +426,8 @@
   "https://suumo.jp/chukoikkodate/chiba/sc_sammu/nc_22107280/": 2200000,
   "https://suumo.jp/chukoikkodate/chiba/sc_isumi/nc_22197069/": 1580000,
   "https://suumo.jp/chukoikkodate/ibaraki/sc_komitama/nc_21059080/": 4800000,
-  "https://suumo.jp/chukoikkodate/chiba/sc_mobara/nc_22390628/": 1500000
+  "https://suumo.jp/chukoikkodate/chiba/sc_mobara/nc_22390628/": 1500000,
+  "https://suumo.jp/chukoikkodate/chiba/sc_sammu/nc_22404899/": 2800000,
+  "https://suumo.jp/chukoikkodate/ibaraki/sc_hitachiota/nc_21615861/": 2980000,
+  "https://suumo.jp/chukoikkodate/ibaraki/sc_kitaibaraki/nc_22402618/": 330000
 }
